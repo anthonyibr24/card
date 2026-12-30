@@ -129,7 +129,7 @@ endobj
 endobj
 11 0 obj
 <<
-/Length 11616
+/Length 12303
 >>
 stream
 1 0 0 1 0 0 cm
@@ -467,6 +467,67 @@ Q
 q
 1 0 0 1 41 514.75 cm
 Q
+q
+1 0 0 1 35.25 498.75 cm
+q
+0 0 0 rg
+q
+1 0 0 1 0 2 cm
+q
+0.12549 0.12549 0.12549 rg
+0.12549 0.12549 0.12549 RG
+n
+0 1.3125 m
+244.453 1.3125 l
+S
+BT
+1 0 0 1 0 2.5 Tm
+/F4+0 9.5 Tf
+12 TL
+(Research Intern, TU Bergakademie Freiberg, Germany) Tj
+T*
+ET
+Q
+Q
+BT
+1 0 0 1 350 4 Tm
+T*
+ET
+q
+1 0 0 1 380 2 cm
+q
+0.12549 0.12549 0.12549 rg
+BT
+1 0 0 1 0 3 Tm
+59.93945 0 Td
+/F2+0 9 Tf
+12 TL
+(Dec 2026 - Jan 2027) Tj
+T*
+-59.93945 0 Td
+ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 41 486.65 cm
+q
+0.12549 0.12549 0.12549 rg
+BT
+1 0 0 1 13 2.9 Tm
+-8 0 Td
+/F3+0 9.2 Tf
+12.1 TL
+(\001 Work on a humanoid robot project at the Chair of Automated and Autonomous Systems, led by Prof. Robert Weidner.) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 0 -30.10 cm
 q
 1 0 0 1 35.25 498.75 cm
 q
@@ -1076,6 +1137,8 @@ T*
 T*
 ET
 Q
+Q
+
 Q
 
 endstream
@@ -2564,7 +2627,7 @@ BT
 1 0 0 1 0 51.3 Tm
 /F3+0 9.2 Tf
 12.1 TL
-(Mechatronics Engineering student at Canadian University Dubai \050GPA 3\05696\051 with hands\055on experience in robotics\054 computer) Tj
+(Mechatronics Engineering student at Canadian University Dubai \050GPA 3\05697\051 with hands\055on experience in robotics\054 computer) Tj
 T*
 (vision\054 and embedded systems\054 including ROS\055based autonomous navigation\054 robotic arm programming\054 and camera\055based) Tj
 T*
@@ -2664,7 +2727,7 @@ BT
 1 0 0 1 0 2.9 Tm
 /F3+0 9.2 Tf
 12.1 TL
-(Canadian University Dubai \174 GPA 3\05696 \174 Expected graduation\072 2027) Tj
+(Canadian University Dubai \174 GPA 3\05697 \174 Expected graduation\072 2027) Tj
 T*
 ET
 Q
@@ -3486,36 +3549,36 @@ xref
 0000001660 00000 n 
 0000001989 00000 n 
 0000002205 00000 n 
-0000013875 00000 n 
-0000013949 00000 n 
-0000015017 00000 n 
-0000015274 00000 n 
-0000023003 00000 n 
-0000023750 00000 n 
-0000024810 00000 n 
-0000025064 00000 n 
-0000032927 00000 n 
-0000033692 00000 n 
-0000034769 00000 n 
-0000035034 00000 n 
-0000043560 00000 n 
-0000044320 00000 n 
-0000045352 00000 n 
-0000045608 00000 n 
-0000053944 00000 n 
-0000054694 00000 n 
-0000054952 00000 n 
-0000055212 00000 n 
-0000055410 00000 n 
-0000055605 00000 n 
-0000055826 00000 n 
-0000056039 00000 n 
-0000056266 00000 n 
-0000056489 00000 n 
-0000067115 00000 n 
-0000067314 00000 n 
-0000091707 00000 n 
-0000092032 00000 n 
+0000014562 00000 n 
+0000014636 00000 n 
+0000015704 00000 n 
+0000015961 00000 n 
+0000023690 00000 n 
+0000024437 00000 n 
+0000025497 00000 n 
+0000025751 00000 n 
+0000033614 00000 n 
+0000034379 00000 n 
+0000035456 00000 n 
+0000035721 00000 n 
+0000044247 00000 n 
+0000045007 00000 n 
+0000046039 00000 n 
+0000046295 00000 n 
+0000054631 00000 n 
+0000055381 00000 n 
+0000055639 00000 n 
+0000055899 00000 n 
+0000056097 00000 n 
+0000056292 00000 n 
+0000056513 00000 n 
+0000056726 00000 n 
+0000056953 00000 n 
+0000057176 00000 n 
+0000067802 00000 n 
+0000068001 00000 n 
+0000092394 00000 n 
+0000092719 00000 n 
 trailer
 <<
 /Size 42
@@ -3524,5 +3587,5 @@ trailer
 /ID [ <415b5e7d6e13671d676b750794f08bc4> <415b5e7d6e13671d676b750794f08bc4> ]
 >>
 startxref
-104389
+105076
 %%EOF
